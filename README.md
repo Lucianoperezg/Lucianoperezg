@@ -20,4 +20,4 @@ Combino conocimientos financieros con Python, SQL y herramientas de visualizaci�
 | [Equity Analysis](https://github.com/lucianoperezg/equity-analysis) | Análisis automático IBEX 35 con PDF y gráficos | — |
 
 ## 📫 Contacto
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_PERFIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luciano-p%C3%A9rez-garc%C3%ADa-9b0b06195/)
